@@ -1,6 +1,5 @@
-# Installation
-
-## Local Installation
+Installation
+# Local Installation
 
 1. Clone the repository:
    ```bash
@@ -12,7 +11,7 @@
    ```
 3. The runnable JAR will be located in the `build/libs/` directory.
 
-## Docker Image
+# Docker Image
 
 The Docker image for Server Manager CLI is available on Docker Hub. Pull the image using:
 ```bash
