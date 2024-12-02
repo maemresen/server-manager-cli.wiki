@@ -1,6 +1,4 @@
-# Supported Commands
-
-## 1. Status
+# 1. Status
 
 **Command**:
 ```bash
@@ -14,9 +12,8 @@ status
 - Retrieves the last event from the database, which could be one of the following statuses: `up`, `down`, `starting`, or `stopping`.
 - If the last event indicates the server is `up`, it calculates the uptime (in `hh:mm:ss`) based on the time elapsed since the last `up` event.
 
-***
 
-## 2. Start Server (`up`)
+# 2. Start Server (`up`)
 
 **Command**:
 ```bash
@@ -33,9 +30,7 @@ up [--before yyyy-mm-dd hh:mm]
 - If the server is already started, no events are added.
 - If the `--before` parameter is provided, the server will automatically stop at the specified time.
 
-***
-
-## 3. Stop Server (`down`)
+# 3. Stop Server (`down`)
 
 **Command**:
 ```bash
@@ -51,9 +46,7 @@ down
     2. `status=down` or `status=failed` (randomly determined) with a pause of 3-10 seconds between events.
 - If the server is already stopped, no events are added.
 
-***
-
-## 4. View History
+# 4. View History
 
 **Command**:
 ```bash
